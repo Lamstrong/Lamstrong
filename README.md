@@ -1,16 +1,19 @@
-## Hi there 👋
+### Привет! Я Микаэль 👋
 
-<!--
-**Lamstrong/Lamstrong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я Frontend-разработчик с опытом создания сложных, высоконагруженных интерфейсов (CRM, дашборды, B2B-системы). 
+В своей работе я делаю фокус на **чистый, понятный и современный код**, а также на грамотную архитектуру клиентской части.
 
-Here are some ideas to get you started:
+Активно интегрирую AI-инструменты в процессы разработки для автоматизации рутины и ускорения доставки фич.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 💻 Мой основной стек:
+* **Core:** TypeScript, JavaScript, HTML5, CSS3/SCSS
+* **Frontend:** React, Next.js
+* **State & Data:** Zustand, Redux Toolkit, Tanstack Query
+* **UI & Tables:** Tanstack Table, MUI, Tailwind CSS
+* **Tools:** RsBuild, Vite, Git, Antigravity
+
+#### 🚀 Что я делаю прямо сейчас:
+Готовлю пару шоукейс-проектов, чтобы продемонстрировать свой актуальный стек (так как основной рабочий код находится под строгим NDA).
+
+#### 📫 Как со мной связаться:
+* Telegram: [@it_frontend_dev](https://t.me/it_frontend_dev)
